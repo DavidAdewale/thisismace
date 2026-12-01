@@ -272,6 +272,7 @@ h1 em .word { padding: 0 .06em .32em 0; margin: 0 -.06em -.32em 0; background: l
 .profile-dialog li a:hover .profile-dialog-arrow { transform: translate(2px, -2px); color: var(--cream); }
 .profile-dialog .profile-spotify:hover .profile-dialog-icon { color: #1ed760; } .profile-dialog .profile-apple-music:hover .profile-dialog-icon { color: #fa5b6f; }
 .profile-dialog .profile-audiomack:hover .profile-dialog-icon { color: #ffa200; } .profile-dialog .profile-youtube:hover .profile-dialog-icon { color: #ff4d5e; }
+.profile-soundcloud:hover, .profile-dialog .profile-soundcloud:hover .profile-dialog-icon { color: #ff5500; }
 .profile-dialog .profile-instagram:hover .profile-dialog-icon { color: #f27aa0; } .profile-dialog .profile-tiktok:hover .profile-dialog-icon { color: #5ee6e6; } .profile-dialog .profile-x:hover .profile-dialog-icon { color: #fff; } .profile-dialog .profile-threads:hover .profile-dialog-icon { color: #fff; }
 .profile-dialog .profile-facebook:hover .profile-dialog-icon { color: #4f8bff; }
 @keyframes dialog-in { from { opacity: 0; transform: translateY(24px) scale(.96); filter: blur(8px); } to { opacity: 1; transform: none; filter: none; } }
@@ -377,7 +378,7 @@ h1 em .word { padding: 0 .06em .32em 0; margin: 0 -.06em -.32em 0; background: l
   .badge { left: -6%; bottom: 4%; }
   .chip { right: -4%; top: 6%; }
   .profiles nav { gap: 0; }
-  .profiles a, .profile-pending { width: 34px; height: 34px; }
+  .profiles a, .profile-pending { width: clamp(28px, 8.5vw, 34px); height: 34px; }
   .profile-divider { margin-inline: .35rem; }
 }
 

@@ -6,6 +6,7 @@ export const profiles: { label: string; group: "music" | "social"; url: string |
   { label: "Apple Music", group: "music", url: "https://music.apple.com/us/artist/mace/1475786949" },
   { label: "Audiomack", group: "music", url: "https://audiomack.com/realmace" },
   { label: "YouTube", group: "music", url: "https://www.youtube.com/@thisismace" },
+  { label: "SoundCloud", group: "music", url: "https://on.soundcloud.com/IaX76uiHazRJk7FxdI" },
   { label: "Instagram", group: "social", url: "https://www.instagram.com/real.mace/" },
   { label: "TikTok", group: "social", url: "https://www.tiktok.com/@real.mace" },
   { label: "X", group: "social", url: "https://x.com/realmace_" },
